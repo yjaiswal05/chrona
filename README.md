@@ -1,6 +1,6 @@
 # Chrona
 
-Chrona is an AI-powered organizational memory system based on the architecture document `Chrona - System Architecture Document (v1.0).pdf`.
+Chrona is an AI-powered Organizational Memory System built on top of Cognee's persistent hybrid Graph + Vector memory.
 
 ## Implemented foundation
 
@@ -81,10 +81,3 @@ $env:CHRONA_MEMORY_PROVIDER="cognee"
 ```
 
 The placeholders are read from `backend/src/main/resources/application.yml`. A real `CogneeCloudClient` still needs to be implemented against Cognee's API before `CHRONA_MEMORY_PROVIDER=cognee` can replace the in-memory adapter.
-
-## Next development slices
-
-1. Replace `InMemoryCogneeClient` with a real `CogneeCloudClient`.
-2. Replace the rule-based `OllamaClient` extraction stub with Ollama/Qwen JSON extraction.
-- Add persistence and broader Nimbus Commerce demo data, including 20 meetings, 15 decisions, PRs, and incidents.
-4. Add API and component tests once dependencies are installed.

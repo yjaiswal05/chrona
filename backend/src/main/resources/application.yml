@@ -1,0 +1,23 @@
+spring:
+  application:
+    name: chrona-backend
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 10MB
+
+server:
+  port: 8080
+
+chrona:
+  llm:
+    ollama-url: ${OLLAMA_URL:http://localhost:11434}
+    model: ${OLLAMA_MODEL:qwen3}
+  memory:
+    provider: ${CHRONA_MEMORY_PROVIDER:in-memory}
+  cognee:
+    # Configure these via environment variables for safety.
+    endpoint: ${COGNEE_ENDPOINT:https://api.cognee.ai}
+    api-key: ${COGNEE_API_KEY:}
+    project-id: ${COGNEE_PROJECT_ID:}
+    dataset-name: ${COGNEE_DATASET_NAME:}

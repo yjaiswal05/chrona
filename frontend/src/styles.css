@@ -1,0 +1,125 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  font-family: "Roboto", sans-serif;
+  color: #111827;
+  background: #f8fafc;
+  --md-primary: #1e88e5;
+  --md-on-primary: #ffffff;
+  --md-surface: #ffffff;
+  --md-background: #f8fafc;
+  --md-on-surface: #111827;
+  --md-surface-border: rgba(15, 23, 42, 0.08);
+  --md-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+  --md-divider: rgba(15, 23, 42, 0.12);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--md-background);
+  color: var(--md-on-surface);
+  font-family: "Roboto", sans-serif;
+}
+
+.glass-panel {
+  border: 1px solid var(--md-surface-border);
+  background: var(--md-surface);
+  box-shadow: var(--md-shadow);
+  border-radius: 24px;
+}
+
+.material-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  border-radius: 20px;
+  padding: 0 20px;
+  font-weight: 500;
+  transition: box-shadow 180ms ease, transform 180ms ease, background-color 180ms ease;
+}
+
+.material-button:hover {
+  transform: translateY(-1px);
+}
+
+.material-button-contained {
+  background: var(--md-primary);
+  color: var(--md-on-primary);
+  box-shadow: 0 6px 18px rgba(30, 136, 229, 0.24);
+}
+
+.material-button-outlined {
+  background: transparent;
+  border: 1px solid rgba(15, 23, 42, 0.16);
+  color: var(--md-on-surface);
+}
+
+.material-input,
+.material-select,
+.material-textarea {
+  width: 100%;
+  border: 1px solid rgba(15, 23, 42, 0.12);
+  border-radius: 16px;
+  background: #f8fafc;
+  color: var(--md-on-surface);
+  padding: 14px 16px;
+  transition: border-color 180ms ease, box-shadow 180ms ease;
+}
+
+.material-input:focus,
+.material-select:focus,
+.material-textarea:focus {
+  outline: none;
+  border-color: var(--md-primary);
+  box-shadow: 0 0 0 4px rgba(30, 136, 229, 0.12);
+}
+
+.material-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.65rem 1rem;
+  border-radius: 9999px;
+  border: 1px solid rgba(15, 23, 42, 0.12);
+  background: #f8fafc;
+  color: var(--md-on-surface);
+  font-size: 0.78rem;
+  line-height: 1.5;
+}
+
+.material-card-header {
+  border-bottom: 1px solid var(--md-divider);
+  margin-bottom: 1rem;
+  padding-bottom: 1rem;
+}
+
+.react-flow__node {
+  border-radius: 14px;
+  border: 1px solid rgba(15, 23, 42, 0.12);
+  background: #ffffff;
+  color: #111827;
+  padding: 12px 14px;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+}
+
+.react-flow__edge-path {
+  stroke: #90a4ae;
+  stroke-width: 2;
+}
+
+.react-flow__edge-textpath {
+  fill: #475569;
+  font-size: 0.8rem;
+}

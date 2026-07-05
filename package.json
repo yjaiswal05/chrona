@@ -1,0 +1,16 @@
+{
+  "name": "chrona",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "frontend"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace frontend",
+    "build": "npm run build --workspace frontend",
+    "frontend:install": "npm install",
+    "frontend:dev": "npm run dev --workspace frontend",
+    "frontend:build": "npm run build --workspace frontend",
+    "backend:dev": "mvn spring-boot:run -f backend/pom.xml"
+  }
+}
